@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Plant Digital Nursery · De la graine au champ</title>
+	<meta name="description" content="Plant Digital Nursery : un parcours pédagogique interactif sur la naissance et le développement d'un plant, de la pépinière au repiquage.">
+	<meta name="theme-color" content="#7ea441">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-accueil">
+	<a class="lien-evitement" href="#contenu">Aller au contenu</a>
+	<div class="progression" id="progression" aria-hidden="true"></div>
+
+	<!-- navigation -->
+	<header class="nav" data-nav>
+		<a class="logo" href="index.html" aria-label="Plant Digital Nursery – accueil">
+			<span class="logo__lettres" aria-hidden="true"><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
+			<span class="logo__titre">Plant Digital Nursery</span>
+		</a>
+
+		<button class="nav__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+			<span></span><span></span><span></span>
+		</button>
+
+		<nav aria-label="Navigation principale">
+			<ul class="nav__menu" id="menu" data-nav-menu>
+				<li><a class="nav__lien" href="#accueil">Accueil</a></li>
+				<li><a class="nav__lien" href="#etapes">Étapes</a></li>
+				<li><a class="nav__lien" href="#agritech">Agritech</a></li>
+				<li><a class="nav__lien" href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="contenu">
+
+		<!--en-tete -->
+		<section class="hero hero--accueil" id="accueil">
+			<div class="hero__ligne">
+				<div class="hero__contenu">
+					<h1 class="hero__titre">
+						De la graine au champ,
+						<em class="machine" data-machine="cultivez votre savoir">cultivez votre savoir</em>
+					</h1>
+					<p class="hero__texte">Plant Digital Nursery est un parcours pédagogique interactif qui présente, étape par étape, la naissance et le développement d'un plant : préparation du site, substrat, semis, germination, entretien, suivi numérique et transplantation.</p>
+					<a class="bouton" href="#etapes">Commencer le parcours</a>
+				</div>
+
+                <div class="bande" id="etapes">
+                    <a class="bande__lien" href="choix-du-site.html"><img class="bande__img" src="assets/img/serre-piments.jpeg" alt="Choix du site"></a>
+                    <a class="bande__lien" href="substrat.html"><img class="bande__img" src="assets/img/substrat.jpeg" alt="Substrat"></a>
+                    <a class="bande__lien" href="semis.html"><img class="bande__img" src="assets/img/semis.jpeg" alt="Semis"></a>
+                    <a class="bande__lien" href="germination.html"><img class="bande__img" src="assets/img/germination.jpeg" alt="Germination"></a>
+                    <a class="bande__lien" href="entretien.html"><img class="bande__img" src="assets/img/entretien.jpeg" alt="Entretien"></a>
+                    <a class="bande__lien" href="suivi-numerique.html"><img class="bande__img" src="assets/img/plants-godets.jpeg" alt="Suivi numérique"></a>
+                    <a class="bande__lien" href="repiquage.html"><img class="bande__img" src="assets/img/repiquage.jpeg" alt="Repiquage"></a>
+                </div>
+			</div>
+			<h2 class="hero__legende">LES 7 GRANDES ÉTAPES</h2>
+		</section>
+
+		<!-- agritech -->
+		<section class="section section--texte agritech reveal" id="agritech">
+			<h2 class="section__titre">Pourquoi parler d'Agritech dans une pépinière ?</h2>
+			<p class="section__texte">Les outils numériques ne remplacent pas le savoir-faire : ils aident à observer plus finement, à décider au bon moment et à garder une trace des interventions.</p>
+		</section>
+
+		<section class="section agritech__cartes">
+			<div class="cartes">
+				<article class="carte reveal">
+					<h3 class="carte__titre">Mesurer</h3>
+					<p class="carte__texte">Des capteurs relèvent l'humidité du substrat ou la température de l'air.</p>
+				</article>
+				<article class="carte reveal">
+					<h3 class="carte__titre">Identifier</h3>
+					<p class="carte__texte">Des étiquettes à code QR relient chaque lot à sa variété et à sa date de semis.</p>
+				</article>
+				<article class="carte reveal">
+					<h3 class="carte__titre">Suivre</h3>
+					<p class="carte__texte">Un cahier numérique conserve l'historique des arrosages et des observations.</p>
+				</article>
+				<article class="carte reveal">
+					<h3 class="carte__titre">Cartographier</h3>
+					<p class="carte__texte">Un drone survole la parcelle et repère les zones à surveiller.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<!-- pied de page -->
+	<footer class="pied" id="contact">
+		<div class="pied__marque">
+			<a class="logo" href="index.html" aria-label="Plant Digital Nursery – accueil">
+				<span class="logo__lettres" aria-hidden="true"><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
+				<span class="logo__titre">Plant Digital Nursery</span>
+			</a>
+			<p>Projet pédagogique de vulgarisation agricole consacré aux étapes de la croissance et du développement des végétaux, de la pépinière au repiquage.</p>
+		</div>
+
+		<div class="pied__etapes">
+			<h2>LES ÉTAPES</h2>
+			<ol>
+                <li><a href="choix-du-site.html">Choix du site</a></li>
+                <li><a href="substrat.html">Substrat et contenants</a></li>
+                <li><a href="semis.html">Semences et semis</a></li>
+                <li><a href="germination.html">Germination et levée</a></li>
+                <li><a href="entretien.html">Entretien et suivi</a></li>
+                <li><a href="suivi-numerique.html">Suivi numérique</a></li>
+                <li><a href="repiquage.html">Repiquage et drone</a></li>
+            </ol>
+		</div>
+
+		<p class="pied__tech">HTML5 · CSS3 · JavaScript natif</p>
+	</footer>
+
+	<button class="retour-haut" id="retour-haut" type="button" aria-label="Retour en haut de la page">↑</button>
+
+	<script src="assets/js/script.js"></script>
+</body>
+</html>
