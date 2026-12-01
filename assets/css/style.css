@@ -1,0 +1,64 @@
+:root {
+	/* couleurs */
+	--vert: #7ea441;
+	--vert-fonce: #5f8030;
+	--fond: #cad8b3;
+	--gris: #d9d9d9;
+	--texte: #1b1b1b;
+	--blanc: #ffffff;
+
+	/* dimensions */
+	--nav-h: 76px;
+	--largeur-page: 1100px;
+	--largeur-texte: 800px;
+	--rayon: 12px;
+
+	/* effets */
+	--ombre: 0 12px 24px rgba(0, 0, 0, 0.2);
+	--courbe: cubic-bezier(0.4, 0, 0.2, 1);
+
+	/* typographie */
+	--police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+
+/* ---------- remise à zéro ---------- */
+*,*::before,*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: var(--nav-h); /* les ancres ne passent pas sous la barre fixe */
+}
+
+body {
+	background: var(--fond);
+	color: var(--texte);
+	font-family: var(--police);
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+ul,
+ol {
+	list-style: none;
+}
+
+button {
+	font: inherit;
+	color: inherit;
+	cursor: pointer;
+}
