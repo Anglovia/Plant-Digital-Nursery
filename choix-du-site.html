@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Choix du site – Plant Digital Nursery</title>
+	<meta name="description" content="Choix et préparation du site de la pépinière : lumière, eau, sol, vent et accès.">
+	<meta name="theme-color" content="#7ea441">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+	
+</head>
+<body class="page-etape">
+
+	<!-- navigation-->
+	<header class="nav">
+		<a class="logo" href="index.html">
+			<span class="logo__lettres" ><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
+			<span class="logo__titre">Plant Digital Nursery</span>
+		</a>
+
+		<button class="nav__burger" type="button" >
+			<span></span><span></span><span></span>
+		</button>
+
+		<nav >
+			<ul class="nav__menu" id="menu" >
+				<li><a class="nav__lien" href="index.html">Accueil</a></li>
+				<li><a class="nav__lien" href="#site">Le site</a></li>
+				<li><a class="nav__lien" href="#criteres">Critères</a></li>
+				<li><a class="nav__lien" href="#video">Vidéo</a></li>
+				<li><a class="nav__lien" href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="contenu">
+
+		<!-- en-tete -->
+		<section class="hero hero--etape hero--site1">
+			<div class="hero__ligne">
+				<div class="hero__contenu">
+					<h1 class="hero__titre">
+						<em class="machine">Choix et préparation du sitede la pépinière</em>
+					</h1>
+					<p class="hero__texte">Tout commence par un bon emplacement : lumière, eau, sol, vent et accès déterminent la réussite de vos plants.</p>
+					<a class="bouton bouton--contour" href="index.html#etapes">Retour aux étapes</a>
+				</div>
+
+				<!-- eventail-->
+				<div class="eventail" id="eventail" >
+    <div class="eventail__pile">
+        <a class="eventail__carte" style="--k:-3" href="choix-du-site.html"><img class="eventail__img" src="assets/img/serre-piments.jpeg" alt="Choix du site"></a>
+        <a class="eventail__carte" style="--k:-2" href="substrat.html"><img class="eventail__img" src="assets/img/substrat.jpeg" alt="Substrat"></a>
+        <a class="eventail__carte" style="--k:-1" href="semis.html"><img class="eventail__img" src="assets/img/semis.jpeg" alt="Semis"></a>
+        <a class="eventail__carte" style="--k:0" href="germination.html"><img class="eventail__img" src="assets/img/germination.jpeg" alt="Germination"></a>
+        <a class="eventail__carte" style="--k:1" href="entretien.html"><img class="eventail__img" src="assets/img/entretien.jpeg" alt="Entretien"></a>
+        <a class="eventail__carte" style="--k:2" href="suivi-numerique.html"><img class="eventail__img" src="assets/img/plants-godets.jpeg" alt="Suivi numérique"></a>
+        <a class="eventail__carte" style="--k:3" href="repiquage.html"><img class="eventail__img" src="assets/img/repiquage.jpeg" alt="Repiquage"></a>
+    </div>
+    	<button class="eventail__aide" type="button" id="eventailBouton" >Cliquer pour déplier les étapes</button>
+	</div>
+	</div>
+		</section>
+
+		<!-- introduction-->
+		<section class="section section--texte intro reveal" id="site">
+			<p>Le site de la pépinière doit offrir aux jeunes plants <strong>de la lumière, de l'eau et un sol sain</strong>, tout en restant facile d'accès pour le transport des plants et du matériel.</p>
+			<p>Avant toute installation, on observe le terrain : course du soleil, zones d'ombre, stagnation d'eau après la pluie, direction du vent dominant.</p>
+		</section>
+
+		<!-- photo -->
+		<section class="section photos" >
+			<figure class="photo reveal">
+				<img class="photo__img" src="assets/img/sol-ratissage.jpeg" alt="Terrain ameubli au râteau" loading="lazy">
+				<figcaption class="photo__legende">Un terrain ameubli et débarrassé des pierres avant l'implantation.</figcaption>
+			</figure>
+			<figure class="photo reveal">
+				<img class="photo__img" src="assets/img/substrat.jpeg" alt="Poignée de terre meuble" loading="lazy">
+				<figcaption class="photo__legende">Un sol meuble et sain, qui laisse l'eau s'écouler sans stagner.</figcaption>
+			</figure>
+			<figure class="photo reveal">
+				<img class="photo__img" src="assets/img/arrosage.jpeg" alt="Arrosage de jeunes plants" loading="lazy">
+				<figcaption class="photo__legende">Un point d'eau proche, pour arroser sans perdre de temps.</figcaption>
+			</figure>
+		</section>
+
+		<!-- critere  -->
+		<section class="section criteres" id="criteres">
+			<h2 class="criteres__titre reveal">Les critères de choix</h2>
+			<p class="criteres__compteur reveal">Cliquez sur un critère pour le valider : <strong data-critere-compteur>0 / 6</strong></p>
+
+			<div class="criteres__grille">
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="lumiere">
+					<h3 class="critere__titre">Lumière</h3>
+					<p class="critere__texte">Au moins 6 heures d'ensoleillement par jour.</p>
+				</button>
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="eau">
+					<h3 class="critere__titre">Eau</h3>
+					<p class="critere__texte">Point d'eau proche et de bonne qualité.</p>
+				</button>
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="sol">
+					<h3 class="critere__titre">Sol et pente</h3>
+					<p class="critere__texte">Terrain sain, drainé, avec une pente douce.</p>
+				</button>
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="vent">
+					<h3 class="critere__titre">Vent</h3>
+					<p class="critere__texte">Haie brise-vent pour protéger les plants.</p>
+				</button>
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="acces">
+					<h3 class="critere__titre">Accès</h3>
+					<p class="critere__texte">Entrée simple et chemin praticable toute l'année.</p>
+				</button>
+				<button class="critere reveal" type="button" aria-pressed="false" data-critere="preparation">
+					<h3 class="critere__titre">Préparé</h3>
+					<p class="critere__texte">Terrain nettoyé, nivelé et délimité avant les semis.</p>
+				</button>
+			</div>
+
+			<p class="criteres__bravo" data-critere-bravo hidden>Bravo, votre site est prêt pour accueillir la pépinière !</p>
+		</section>
+
+		<!--video-->
+		<section class="video reveal" id="video">
+			<h2 class="video__titre">Choix et préparation du site</h2>
+			<div class="video__separateur" aria-hidden="true"></div>
+			<!-- Pour ajouter la vidéo : déposer le fichier dans assets/video/ et ajuster data-video -->
+			<div class="lecteur" data-video="assets/video/choix-du-site.mp4">
+				<video src="assets/video/videoplayback (1).mp4" autoplay loop muted playsinline></video>
+			</div>
+		</section>
+
+		<!-- etape suivant et precedente  -->
+		<nav class="etapes-nav" aria-label="Navigation entre les étapes">
+            <span></span>
+            <a class="etapes-nav__lien etapes-nav__lien--suivant" href="substrat.html"><span class="etapes-nav__sens">Étape suivante </span><strong>Substrat et contenants</strong></a>
+        </nav>
+	</main>
+
+	<footer class="pied" id="contact">
+    <div class="pied__marque">
+        <a class="logo" href="index.html"><span class="logo__lettres"><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span><span class="logo__titre">Plant Digital Nursery</span></a>
+        <p>Projet pédagogique consacré aux étapes de la croissance et du développement des végétaux, de la pépinière au repiquage.</p>
+    </div>
+    <div class="pied__etapes">
+    	<h2>LES ÉTAPES</h2>
+    	<ol>
+        	<li><a href="choix-du-site.html">Choix du site</a></li><li><a href="substrat.html">Substrat et contenants</a></li>
+        	<li><a href="semis.html">Semences et semis</a></li><li><a href="germination.html">Germination et levée</a></li>
+        	<li><a href="entretien.html">Entretien et suivi</a></li><li><a href="suivi-numerique.html">Suivi numérique</a></li>
+        	<li><a href="repiquage.html">Repiquage et drone</a></li>
+    	</ol>
+    </div>
+    <p class="pied__tech">HTML5 · CSS3 · JavaScript</p>
+</footer>
+<script src="assets/script/script.js"></script>
+</body>
+</html>

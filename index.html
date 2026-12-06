@@ -12,22 +12,21 @@
 	<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="page-accueil">
-	<a class="lien-evitement" href="#contenu">Aller au contenu</a>
-	<div class="progression" id="progression" aria-hidden="true"></div>
+	<div class="progression" id="progression" ></div>
 
 	<!-- navigation -->
-	<header class="nav" data-nav>
-		<a class="logo" href="index.html" aria-label="Plant Digital Nursery – accueil">
-			<span class="logo__lettres" aria-hidden="true"><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
+	<header class="nav" >
+		<a class="logo" href="index.html" >
+			<span class="logo__lettres" ><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
 			<span class="logo__titre">Plant Digital Nursery</span>
 		</a>
 
-		<button class="nav__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+		<button class="nav__burger" type="button"   id= "boutonMenu">
 			<span></span><span></span><span></span>
 		</button>
 
-		<nav aria-label="Navigation principale">
-			<ul class="nav__menu" id="menu" data-nav-menu>
+		<nav >
+			<ul class="nav__menu" id="menu" >
 				<li><a class="nav__lien" href="#accueil">Accueil</a></li>
 				<li><a class="nav__lien" href="#etapes">Étapes</a></li>
 				<li><a class="nav__lien" href="#agritech">Agritech</a></li>
@@ -43,8 +42,8 @@
 			<div class="hero__ligne">
 				<div class="hero__contenu">
 					<h1 class="hero__titre">
-						De la graine au champ,
-						<em class="machine" data-machine="cultivez votre savoir">cultivez votre savoir</em>
+						
+						<em class="machine">De la graine au champ,cultivez votre savoir</em>
 					</h1>
 					<p class="hero__texte">Plant Digital Nursery est un parcours pédagogique interactif qui présente, étape par étape, la naissance et le développement d'un plant : préparation du site, substrat, semis, germination, entretien, suivi numérique et transplantation.</p>
 					<a class="bouton" href="#etapes">Commencer le parcours</a>
@@ -94,8 +93,8 @@
 	<!-- pied de page -->
 	<footer class="pied" id="contact">
 		<div class="pied__marque">
-			<a class="logo" href="index.html" aria-label="Plant Digital Nursery – accueil">
-				<span class="logo__lettres" aria-hidden="true"><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
+			<a class="logo" href="index.html">
+				<span class="logo__lettres" ><span class="logo__p">P</span><span class="logo__d">D</span><span class="logo__n">N</span></span>
 				<span class="logo__titre">Plant Digital Nursery</span>
 			</a>
 			<p>Projet pédagogique de vulgarisation agricole consacré aux étapes de la croissance et du développement des végétaux, de la pépinière au repiquage.</p>
@@ -116,9 +115,6 @@
 
 		<p class="pied__tech">HTML5 · CSS3 · JavaScript natif</p>
 	</footer>
-
-	<button class="retour-haut" id="retour-haut" type="button" aria-label="Retour en haut de la page">↑</button>
-
-	<script src="assets/js/script.js"></script>
+	<script src="assets/script/script.js"></script>
 </body>
 </html>
