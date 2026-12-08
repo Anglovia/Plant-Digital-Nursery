@@ -9,7 +9,7 @@ if (boutonMenu && menu) {
     boutonMenu.addEventListener("click", function () {
         menu.classList.toggle("est-ouvert");
         boutonMenu.classList.toggle("est-ouvert");
-        boutonMenu.setAttribute("aria-expanded", menu.classList.contains("est-ouvert"));
+        //boutonMenu.setAttribute("aria-expanded", menu.classList.contains("est-ouvert"));
     });
 }
 
